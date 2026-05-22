@@ -97,7 +97,6 @@ const HoldConfirmPassword = (e) => {
   }
 };
 const BaseURL = import.meta.env.VITE_BASE_URL;
-
   const handleSubmit = async (e) => {
     e.preventDefault();
 
